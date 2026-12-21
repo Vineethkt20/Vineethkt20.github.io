@@ -3,133 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vineeth Kundil Thazhathethil — Junior Data Analyst</title>
-<meta name="description" content="Junior Data Analyst in Mississauga, Ontario. Power BI, SQL, Python and Excel dashboards, KPI reporting and data quality work.">
+<title>Vineeth KT — Junior Data Analyst</title>
+<meta name="description" content="Junior Data Analyst in Mississauga, Ontario. Power BI, SQL, Python and Excel dashboards and KPI reporting.">
 <style>
 :root{--navy:#12355b;--teal:#0e7c7b;--ink:#1c2b3a;--muted:#5a6b7c;--bg:#f6f8fa;--card:#fff;--line:#dfe7ee;--soft:#eaf2f2}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
 a{color:var(--teal);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:10}
-nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px;flex-wrap:wrap}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+/* Header: solid, one row, ~60px */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.bar{height:60px;display:flex;align-items:center;justify-content:space-between}
 .logo{font-weight:700;color:var(--navy);font-size:1.05rem}
-.links{display:flex;gap:20px;flex-wrap:wrap;font-size:.95rem}
-.links a{color:var(--ink)}
-.hero{background:linear-gradient(135deg,#12355b,#0e7c7b);color:#fff;padding:72px 0 64px}
-.hero .eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;opacity:.85;margin-bottom:12px}
-.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin-bottom:14px}
-.hero p{max-width:680px;font-size:1.12rem;opacity:.95}
-.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;border:1px solid #fff}
+.burger{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:10px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.menu{display:none;background:#fff;border-top:1px solid var(--line);padding:8px 18px 14px}
+.menu.open{display:block}
+.menu a{display:block;padding:10px 2px;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.menu a:last-child{border-bottom:0}
+@media(min-width:760px){
+  .burger{display:none}
+  .menu{display:flex!important;gap:22px;border:0;padding:0;background:transparent}
+  .menu a{border:0;padding:0;font-weight:500}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+}
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;padding:40px 0 36px}
+.hero .loc{letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;opacity:.85;margin-bottom:10px}
+.hero h1{font-size:clamp(2rem,8vw,3rem);line-height:1.1}
+.hero h2{font-size:clamp(1.25rem,5vw,1.7rem);font-weight:600;color:#cdeeed;margin:4px 0 12px}
+.hero p{max-width:560px;opacity:.96}
+.btns{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;border:1px solid #fff;font-size:.95rem}
 .btn.primary{background:#fff;color:var(--navy)}
 .btn.ghost{color:#fff}
-section{padding:56px 0 8px}
-h2{color:var(--navy);font-size:1.6rem;margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:24px;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{color:var(--navy);margin-bottom:8px;font-size:1.08rem}
-.card p,.card li{color:var(--muted);font-size:.97rem}
-ul{padding-left:18px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.tag{background:var(--soft);color:var(--navy);padding:5px 11px;border-radius:999px;font-size:.85rem;font-weight:600}
-.featured{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.featured img{width:100%;display:block;border-bottom:1px solid var(--line)}
-.featured .body{padding:26px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}
-.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
-.kpi b{display:block;color:var(--navy);font-size:1.25rem}
-.kpi span{color:var(--muted);font-size:.85rem}
-.timeline{display:grid;gap:16px}
-.role{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:20px 22px}
-.role h3{color:var(--navy)}
-.meta{color:var(--teal);font-weight:600;font-size:.92rem;margin:2px 0 8px}
-.role p{color:var(--muted)}
-footer{margin-top:64px;background:var(--navy);color:#dce7f2;padding:44px 0}
-footer h2{color:#fff}
-footer a{color:#9fd8d7}
-.small{opacity:.75;font-size:.9rem;margin-top:18px}
-@media(max-width:640px){.hero{padding:52px 0 44px}.links{gap:14px}}
+.btn.teal{background:var(--teal);border-color:var(--teal);color:#fff}
+/* Sections: tighter gaps */
+section{padding:28px 0 4px}
+h2.sec{color:var(--navy);font-size:1.4rem;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{color:var(--navy);font-size:1.05rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem}
+/* Project */
+.shot{width:100%;display:block;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}
+.hint{font-size:.78rem;color:var(--muted);text-align:center;margin:6px 0 12px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.metric{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}
+.metric b{display:block;color:var(--navy);font-size:1.1rem}
+.metric span{color:var(--muted);font-size:.78rem}
+.insight{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.insight strong{color:var(--navy)}
+.others{display:grid;gap:12px;margin-top:12px}
+@media(min-width:760px){.others{grid-template-columns:repeat(3,1fr)}}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.tag{background:var(--soft);color:var(--navy);padding:4px 10px;border-radius:999px;font-size:.82rem;font-weight:600}
+/* Skills: one card, grouped tags */
+.group{margin-bottom:14px}.group:last-child{margin-bottom:0}
+.group h4{color:var(--teal);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.group .tags{margin-top:0}
+/* Experience */
+.timeline{display:grid;gap:12px}
+.role{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:14px 16px}
+.role h3{color:var(--navy);font-size:1rem}
+.meta{color:var(--teal);font-weight:600;font-size:.88rem;margin:2px 0 6px}
+.role p{color:var(--muted);font-size:.94rem}
+.certs{margin-top:12px}
+.certs ul{padding-left:18px;color:var(--muted);font-size:.94rem}
+.about p{color:var(--muted)}
+footer{margin-top:32px;background:var(--navy);color:#dce7f2;padding:30px 0 26px}
+footer h2{color:#fff;font-size:1.4rem;margin-bottom:8px}
+footer a{color:#9fd8d7;font-weight:600}
+.small{opacity:.75;font-size:.88rem;margin-top:14px}
+/* Lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(10,25,40,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:92vh;border-radius:8px}
+.lightbox button{position:absolute;top:14px;right:16px;background:#fff;border:0;width:40px;height:40px;border-radius:50%;font-size:1.2rem;cursor:pointer;color:var(--navy)}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-<div class="logo">Vineeth KT</div>
-<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
-</nav></div></header>
+<header><div class="wrap">
+<div class="bar">
+<a class="logo" href="#">Vineeth KT</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</div>
+<nav class="menu" id="menu">
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</div></header>
 
 <div class="hero"><div class="wrap">
-<p class="eyebrow">Mississauga, Ontario · Open to relocate across Canada</p>
-<h1>Hi, I'm Vineeth.<br>I'm a Junior Data Analyst.</h1>
-<p>I build clear dashboards and KPI reports with Power BI, SQL, Python and Excel — the kind managers can actually read in a meeting and act on.</p>
+<p class="loc">Mississauga, Ontario · Open to relocate across Canada</p>
+<h1>Vineeth KT</h1>
+<h2>Junior Data Analyst</h2>
+<p>I build clear Power BI, SQL, Python and Excel dashboards that managers can read in a meeting and act on.</p>
 <div class="btns">
-<a class="btn primary" href="#projects">See my work</a>
+<a class="btn primary" href="resume.pdf">Resume</a>
+<a class="btn ghost" href="#projects">Projects</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/vineeth-kt" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn ghost" href="https://github.com/Vineethkt20" target="_blank" rel="noopener">GitHub</a>
 </div>
 </div></div>
 
-<section id="about"><div class="wrap">
-<h2>About me</h2>
-<p class="sub">I came to Canada for my graduate certificate in Cloud Data Management at Conestoga College after my BTech in Computer Science in India. Since then I've been focused on one thing: getting really good at turning messy data into clean, useful reporting. I'm currently in NPower Canada's AI and Data Analytics program, and I'm looking for a junior data analyst, business analyst or BI role where I can grow with a team.</p>
+<section id="projects"><div class="wrap">
+<h2 class="sec">Projects</h2>
+<div class="card">
+<h3>Retail Sales &amp; Operations KPI Dashboard</h3>
+<img class="shot" id="shot" src="assets/dashboard.png" alt="Retail Sales and Operations KPI dashboard" tabindex="0">
+<p class="hint">Tap to enlarge</p>
+<p>Retail managers needed weekly sales, category and returns performance in one view. I cleaned a 5,000-order dataset and built the SQL, Excel workbook and dashboard behind it.</p>
+<div class="metrics">
+<div class="metric"><b>$875,906</b><span>Total sales</span></div>
+<div class="metric"><b>32.0%</b><span>Margin</span></div>
+<div class="metric"><b>6.1%</b><span>Return rate</span></div>
+</div>
+<p class="insight"><strong>Key insight:</strong> Online returns (7.7%) ran well above in-store (4.3%) — a clear place to look first.</p>
+<a class="btn teal" href="https://github.com/Vineethkt20/retail-sales-kpi-dashboard" target="_blank" rel="noopener">View on GitHub</a>
+</div>
+
+<div class="others">
+<div class="card"><h3>Cloud Data Management</h3><p>Conestoga coursework processing 30,000+ records a day — data flows, quality checks, normalised databases and KPI reporting.</p><div class="tags"><span class="tag">ETL</span><span class="tag">Data quality</span><span class="tag">Warehousing</span></div></div>
+<div class="card"><h3>SharePoint &amp; Power Platform capstone</h3><p>Enterprise content management on Microsoft 365 — SharePoint Online, Entra ID, Power Apps and Power Automate workflows.</p><div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Platform</span><span class="tag">Microsoft 365</span></div></div>
+<div class="card"><h3>Mediconnect</h3><p>BTech healthcare web app connecting patients, donors, doctors and hospitals, with REST APIs and role-based access.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span><span class="tag">Next.js</span></div></div>
+</div>
 </div></section>
 
 <section id="skills"><div class="wrap">
-<h2>What I work with</h2>
-<p class="sub">The tools I use day to day, from cleaning data to presenting it.</p>
-<div class="grid">
-<div class="card"><h3>Dashboards &amp; reporting</h3><p>Power BI, Looker and DOMO dashboards, KPI scorecards and regular business reporting.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Looker</span><span class="tag">DOMO</span><span class="tag">DAX</span></div></div>
-<div class="card"><h3>Data &amp; analysis</h3><p>Writing SQL queries, cleaning and validating data, and exploring it in Python and Excel.</p><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Advanced Excel</span></div></div>
-<div class="card"><h3>Data pipelines &amp; cloud</h3><p>ETL basics, data modelling and warehousing concepts, on AWS and Microsoft Azure.</p><div class="tags"><span class="tag">ETL</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">MySQL</span><span class="tag">MongoDB</span></div></div>
-<div class="card"><h3>Microsoft 365</h3><p>SharePoint Online, Power Apps and Power Automate for team workflows and content management.</p><div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Apps</span><span class="tag">Power Automate</span><span class="tag">Git</span></div></div>
-</div>
-</div></section>
-
-<section id="projects"><div class="wrap">
-<h2>Projects</h2>
-<p class="sub">Work I've built to practise the full flow — clean the data, analyse it, then present it so the story is obvious.</p>
-
-<div class="featured">
-<img src="assets/dashboard.png" alt="Retail Sales and Operations KPI dashboard with sales, orders, margin and return-rate cards">
-<div class="body">
-<h3 style="color:var(--navy);font-size:1.3rem">Retail Sales &amp; Operations KPI Dashboard</h3>
-<p style="color:var(--muted);margin-top:8px">I built this to answer the questions a retail manager asks every week: how are sales trending, which categories and regions carry the business, and where are returns eating into margin? I cleaned a 5,000-order dataset, wrote the SQL behind each view, built an Excel KPI workbook, and laid the dashboard out the way I'd build it in Power BI.</p>
-<div class="kpis">
-<div class="kpi"><b>$875,906</b><span>Total sales</span></div>
-<div class="kpi"><b>5,000</b><span>Orders</span></div>
-<div class="kpi"><b>$175.18</b><span>Avg. order value</span></div>
-<div class="kpi"><b>32.0%</b><span>Margin</span></div>
-<div class="kpi"><b>6.1%</b><span>Return rate</span></div>
-<div class="kpi"><b>54.1%</b><span>Online share</span></div>
-</div>
-<p style="color:var(--muted)"><strong style="color:var(--navy)">What stood out:</strong> Electronics drove 45.9% of sales, November–December alone was 29.7% of the year, and online returns (7.7%) ran well above in-store (4.3%) — a clear place to look first.</p>
-<div class="tags"><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Python</span><span class="tag">KPI reporting</span></div>
-<p style="margin-top:18px"><a href="https://github.com/Vineethkt20/retail-sales-kpi-dashboard" target="_blank" rel="noopener"><strong>View the project on GitHub →</strong></a></p>
-</div>
-</div>
-
-<div class="grid" style="margin-top:18px">
-<div class="card"><h3>Cloud Data Management</h3><p>Coursework at Conestoga processing and analysing 30,000+ records a day — mapping data flows, checking quality, designing normalised databases and reporting KPIs.</p><div class="tags"><span class="tag">ETL</span><span class="tag">Data quality</span><span class="tag">Warehousing</span></div></div>
-<div class="card"><h3>SharePoint &amp; Power Platform capstone</h3><p>An enterprise content management setup on Microsoft 365 — SharePoint Online, Entra ID access, and Power Apps / Power Automate workflows for a team.</p><div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Platform</span><span class="tag">Microsoft 365</span></div></div>
-<div class="card"><h3>Mediconnect</h3><p>My BTech project: a healthcare web app connecting patients, donors, doctors and hospitals, with REST APIs, role-based access and a Next.js front end.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span><span class="tag">Next.js</span></div></div>
+<h2 class="sec">Skills</h2>
+<div class="card">
+<div class="group"><h4>Dashboards &amp; reporting</h4><div class="tags"><span class="tag">Power BI</span><span class="tag">Looker</span><span class="tag">DOMO</span><span class="tag">DAX</span><span class="tag">KPI reporting</span></div></div>
+<div class="group"><h4>Data &amp; analysis</h4><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Advanced Excel</span><span class="tag">Data quality</span></div></div>
+<div class="group"><h4>Pipelines &amp; cloud</h4><div class="tags"><span class="tag">ETL</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">MySQL</span><span class="tag">MongoDB</span></div></div>
+<div class="group"><h4>Microsoft 365</h4><div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Apps</span><span class="tag">Power Automate</span><span class="tag">Git</span></div></div>
 </div>
 </div></section>
 
 <section id="experience"><div class="wrap">
-<h2>Experience &amp; education</h2>
-<p class="sub">Where I've worked and studied so far.</p>
+<h2 class="sec">Experience &amp; education</h2>
 <div class="timeline">
-<div class="role"><h3>Data Analyst — Invisor Global</h3><p class="meta">Kochi, India · Mar – Sep 2021</p><p>Analysed and cleaned business data, prepared reports, and supported the team with day-to-day data requests.</p></div>
-<div class="role"><h3>AI and Data Analytics Program — NPower Canada</h3><p class="meta">Oct 2026 – Jan 2027 (expected)</p><p>Hands-on training in Looker, DOMO and Google Analytics, with professional development alongside the technical work.</p></div>
-<div class="role"><h3>Graduate Certificate, Cloud Data Management — Conestoga College</h3><p class="meta">Milton, Ontario · 2024 – 2025</p><p>Two-year program covering cloud data platforms, ETL, data modelling and analytics.</p></div>
-<div class="role"><h3>BTech, Computer Science — PRIST University</h3><p class="meta">Tamil Nadu, India · 2019 – 2023</p><p>Computer science degree; final project was the Mediconnect healthcare platform above.</p></div>
+<div class="role"><h3>Data Analyst — Invisor Global</h3><p class="meta">Kochi, India · Mar – Sep 2021</p><p>Analysed and cleaned business data, prepared reports, and supported day-to-day data requests.</p></div>
+<div class="role"><h3>AI and Data Analytics Program — NPower Canada</h3><p class="meta">Oct 2026 – Jan 2027 (expected)</p><p>Hands-on training in Looker, DOMO and Google Analytics.</p></div>
+<div class="role"><h3>Graduate Certificate, Cloud Data Management — Conestoga College</h3><p class="meta">Milton, Ontario · 2024 – 2025</p><p>Cloud data platforms, ETL, data modelling and analytics.</p></div>
+<div class="role"><h3>BTech, Computer Science — PRIST University</h3><p class="meta">Tamil Nadu, India · 2019 – 2023</p><p>Computer science degree; final project was Mediconnect.</p></div>
 </div>
-
-<div class="grid" style="margin-top:18px">
-<div class="card"><h3>Certifications</h3><ul>
+<div class="card certs"><h3>Certifications</h3><ul>
 <li>AWS Certified Cloud Practitioner</li>
 <li>IBM Data Analyst Professional Certificate</li>
 <li>IBM Business Intelligence</li>
@@ -137,19 +161,46 @@ footer a{color:#9fd8d7}
 <li>Google Business Intelligence — in progress</li>
 <li>Microsoft Azure Data Engineer Associate — in progress</li>
 </ul></div>
-<div class="card"><h3>What I'm looking for</h3><p>A junior data analyst, business analyst or BI/reporting role in Canada. I'm based in Mississauga, happy with remote, hybrid or on-site, and I can relocate anywhere in Canada.</p></div>
-</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2 class="sec">About</h2>
+<div class="card about"><p>I came to Canada for a graduate certificate in Cloud Data Management at Conestoga College after my BTech in Computer Science in India. I'm currently in NPower Canada's AI and Data Analytics program, focused on turning messy data into clean, useful reporting. I'm looking for a junior data analyst, business analyst or BI role in Canada — remote, hybrid or on-site, and I can relocate anywhere in Canada.</p></div>
 </div></section>
 
 <footer id="contact"><div class="wrap">
 <h2>Let's talk</h2>
 <p>I'm actively looking for my next role and I'd love to hear about opportunities on your team.</p>
-<p style="margin-top:14px">
+<p style="margin-top:12px">
 <a href="https://www.linkedin.com/in/vineeth-kt" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://github.com/Vineethkt20" target="_blank" rel="noopener">GitHub</a> &nbsp;·&nbsp;
 <a href="https://github.com/Vineethkt20/retail-sales-kpi-dashboard" target="_blank" rel="noopener">Retail dashboard project</a>
 </p>
 <p class="small">Vineeth Kundil Thazhathethil · Mississauga, Ontario, Canada</p>
 </div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Dashboard enlarged">
+<button id="close" aria-label="Close">✕</button>
+<img src="assets/dashboard.png" alt="Retail Sales and Operations KPI dashboard enlarged">
+</div>
+
+<script>
+var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',function(){
+  var open=menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open);
+  burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+});
+menu.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+});
+var lb=document.getElementById('lightbox'),shot=document.getElementById('shot');
+function openLb(){lb.classList.add('open');document.body.style.overflow='hidden';}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';}
+shot.addEventListener('click',openLb);
+shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb();}});
+lb.addEventListener('click',closeLb);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb();menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+</script>
 </body>
 </html>
