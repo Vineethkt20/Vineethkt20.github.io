@@ -167,6 +167,22 @@ footer a{color:#9fd8d7;font-weight:600}
 @media(max-width:480px){.appu-panel{right:10px;bottom:88px}.appu-btn{right:14px;bottom:14px}}
 @media(prefers-reduced-motion:reduce){.appu-pup .ear,.appu-pup .tail,.appu-pup .eye,.appu-panel.thinking .appu-pup .head{animation:none}}
 
+
+/* Profile + featured projects */
+.hero-grid{display:grid;gap:22px;align-items:center}
+@media(min-width:760px){.hero-grid{grid-template-columns:1fr 190px}}
+.profile-wrap{text-align:center}
+.profile{width:168px;height:168px;object-fit:cover;object-position:center 28%;border-radius:50%;border:4px solid rgba(255,255,255,.9);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.profile-cap{font-size:.85rem;opacity:.92;margin-top:8px}
+.hero-email{margin-top:14px;font-size:.95rem}.hero-email a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.project{margin-bottom:16px}
+.project-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.kicker{color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.gallery figure{margin:0}.gallery figcaption{font-size:.78rem;color:var(--muted);text-align:center;margin-top:5px;font-weight:600}
+.project-links{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.sample-note{background:#fff8e6;border:1px solid #f0d48a;color:#6b5310;border-radius:9px;padding:9px 12px;font-size:.9rem;margin-top:12px}
+@media(max-width:640px){.gallery{grid-template-columns:1fr}.profile{width:132px;height:132px}}
 </style>
 </head>
 <body>
@@ -184,13 +200,14 @@ footer a{color:#9fd8d7;font-weight:600}
 </nav>
 </div></header>
 
-<div class="hero"><div class="wrap">
+<div class="hero"><div class="wrap"><div class="hero-grid"><div>
 <p class="loc">Vineeth KT · Junior Data Analyst · Mississauga, Ontario</p>
 <h1>Turning messy data into clear dashboards and decisions.</h1>
 <p>Power BI, SQL, Python and Excel reporting that helps teams see performance at a glance — open to relocate across Canada.</p>
+<p class="hero-email">Email: <a href="mailto:vineethviviz@gmail.com">vineethviviz@gmail.com</a></p>
 <div class="btns">
-<a class="btn primary" href="resume.pdf">Resume</a>
-<a class="btn ghost" href="#projects">Projects</a>
+<a class="btn primary" href="resume.pdf" download>Download Resume</a>
+<a class="btn ghost" href="#projects">Featured Projects</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/vineeth-kt" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 <div class="stats">
@@ -198,31 +215,82 @@ footer a{color:#9fd8d7;font-weight:600}
 <div class="stat"><b>30,000+</b><span>records a day in my cloud data project</span></div>
 <div class="stat"><b>4</b><span>completed certifications, 2 more in progress</span></div>
 </div>
-</div></div>
+</div><div class="profile-wrap"><img class="profile" src="assets/profile.jpg" alt="Vineeth KT"><div class="profile-cap">Vineeth KT<br>Mississauga, Ontario</div></div>
+</div></div></div>
 
 <section id="projects"><div class="wrap">
-<h2 class="sec">Projects</h2>
-<div class="card">
+<h2 class="sec">Featured Projects</h2>
+<p style="color:var(--muted);margin:-6px 0 14px">An end-to-end analysis of 5,000 retail orders, plus the other work behind my analyst profile. Tap any screenshot to enlarge.</p>
+
+<div class="card project">
+<p class="kicker">Power BI · SQL · Excel · Python</p>
 <h3>Retail Sales &amp; Operations KPI Dashboard</h3>
-<img class="shot" id="shot" src="assets/dashboard.png" alt="Retail Sales and Operations KPI dashboard" tabindex="0">
-<p class="hint">Tap to enlarge</p>
+<img class="shot" src="assets/powerbi-overview.png" alt="Retail Sales Power BI dashboard — Overview page" tabindex="0">
+<div class="gallery">
+<figure><img class="shot" src="assets/powerbi-overview.png" alt="Power BI dashboard Overview page" tabindex="0"><figcaption>Overview</figcaption></figure>
+<figure><img class="shot" src="assets/powerbi-category-region.png" alt="Power BI dashboard Category and Region page" tabindex="0"><figcaption>Category &amp; Region</figcaption></figure>
+<figure><img class="shot" src="assets/powerbi-returns.png" alt="Power BI dashboard Returns page" tabindex="0"><figcaption>Returns</figcaption></figure>
+</div>
+<p class="sample-note"><strong>Data note:</strong> synthetic/sample dataset created for portfolio analysis — 5,000 retail orders, clearly labelled on every dashboard page.</p>
 <div class="case">
-<div><h4>The problem</h4><p>Sales, category and returns numbers lived in separate places, so weekly performance was hard to see at a glance.</p></div>
-<div><h4>What I did</h4><p>Cleaned a 5,000-order dataset, wrote the SQL behind each view, built an Excel KPI workbook, and laid the dashboard out the way I'd build it in Power BI.</p></div>
-<div><h4>What I found</h4><p>Online returns (7.7%) ran well above in-store (4.3%), and November–December alone made up 29.7% of the year's sales.</p></div>
+<div><h4>Problem</h4><p>Sales, category and returns numbers lived in separate places, so weekly performance was hard to see at a glance.</p></div>
+<div><h4>Built</h4><p>Cleaned the 5,000-order dataset, wrote SQL queries, built an Excel KPI workbook and a three-page Power BI dashboard: Overview, Category &amp; Region, and Returns.</p></div>
+<div><h4>Result</h4><p>$875,906 sales at 32.0% margin. Online returns (7.7%) ran well above in-store (4.3%), and Nov–Dec made up 29.7% of annual sales.</p></div>
 </div>
 <div class="metrics">
 <div class="metric"><b>$875,906</b><span>Total sales</span></div>
 <div class="metric"><b>32.0%</b><span>Margin</span></div>
 <div class="metric"><b>6.1%</b><span>Return rate</span></div>
 </div>
-<a class="btn teal" href="https://github.com/Vineethkt20/retail-sales-kpi-dashboard" target="_blank" rel="noopener">View on GitHub</a>
+<div class="project-links"><a class="btn teal" href="https://github.com/Vineethkt20/retail-sales-kpi-dashboard" target="_blank" rel="noopener">View on GitHub</a></div>
 </div>
 
-<div class="others">
-<div class="card"><h3>Cloud Data Management</h3><p>Conestoga coursework processing 30,000+ records a day — data flows, quality checks, normalised databases and KPI reporting.</p><div class="tags"><span class="tag">ETL</span><span class="tag">Data quality</span><span class="tag">Warehousing</span></div></div>
-<div class="card"><h3>SharePoint &amp; Power Platform capstone</h3><p>Enterprise content management on Microsoft 365 — SharePoint Online, Entra ID, Power Apps and Power Automate workflows.</p><div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Platform</span><span class="tag">Microsoft 365</span></div></div>
-<div class="card"><h3>Mediconnect</h3><p>BTech healthcare web app connecting patients, donors, doctors and hospitals, with REST APIs and role-based access.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span><span class="tag">Next.js</span></div></div>
+<div class="card project">
+<p class="kicker">HTML · CSS · JavaScript</p>
+<h3>Appu — Portfolio Assistant</h3>
+<img class="shot" src="assets/appu-assistant.png" alt="Appu portfolio assistant chat screenshot" tabindex="0">
+<div class="case">
+<div><h4>Problem</h4><p>Visitors had to scan the whole page to find my skills, projects and contact details.</p></div>
+<div><h4>Built</h4><p>A friendly animated puppy assistant on this site that answers common questions and points people to my work.</p></div>
+<div><h4>Result</h4><p>Recruiters can ask about skills, projects or experience and get a quick, accurate answer — try the Ask Appu button.</p></div>
+</div>
+<div class="project-links"><a class="btn teal" href="https://github.com/Vineethkt20/appu-assistant" target="_blank" rel="noopener">View on GitHub</a></div>
+</div>
+
+<div class="card project">
+<p class="kicker">ETL · Data quality · Warehousing</p>
+<h3>Cloud Data Management Project</h3>
+<img class="shot" src="assets/cloud-etl.png" alt="Cloud data ETL and KPI reporting flow diagram" tabindex="0">
+<div class="case">
+<div><h4>Problem</h4><p>High-volume data needed cleaning and structure before it could be trusted for reporting.</p></div>
+<div><h4>Built</h4><p>Conestoga coursework pipeline: data-flow mapping, cleaning and validation, normalised database design and KPI reporting.</p></div>
+<div><h4>Result</h4><p>Processed and analysed 30,000+ records per day, keeping data accurate and analysis-ready.</p></div>
+</div>
+<div class="project-links"><a class="btn teal" href="https://github.com/Vineethkt20" target="_blank" rel="noopener">GitHub profile</a></div>
+</div>
+
+<div class="card project">
+<p class="kicker">SharePoint · Power Apps · Power Automate</p>
+<h3>SharePoint &amp; Power Platform Capstone</h3>
+<img class="shot" src="assets/sharepoint-capstone.png" alt="SharePoint and Power Platform capstone overview" tabindex="0">
+<div class="case">
+<div><h4>Problem</h4><p>Team content and workflows needed one governed home instead of scattered files and manual steps.</p></div>
+<div><h4>Built</h4><p>Enterprise content management on SharePoint Online with Power Apps data capture, Power Automate workflows and Entra ID access.</p></div>
+<div><h4>Result</h4><p>Central storage, search and repeatable automated workflows for the team.</p></div>
+</div>
+<div class="project-links"><a class="btn teal" href="https://github.com/Vineethkt20" target="_blank" rel="noopener">GitHub profile</a></div>
+</div>
+
+<div class="card project">
+<p class="kicker">Next.js · Node.js · MongoDB · REST APIs</p>
+<h3>Mediconnect — Healthcare Web Application</h3>
+<img class="shot" src="assets/mediconnect.png" alt="Mediconnect healthcare application overview" tabindex="0">
+<div class="case">
+<div><h4>Problem</h4><p>Patients, donors, doctors and hospitals had no single place to connect for donation, care and verified information.</p></div>
+<div><h4>Built</h4><p>BTech final project: REST APIs, role-based access for four user types, doctor chat, crowdfunding and external health APIs.</p></div>
+<div><h4>Result</h4><p>A working multi-role healthcare platform, built end to end as my degree capstone.</p></div>
+</div>
+<div class="project-links"><a class="btn teal" href="https://github.com/Vineethkt20" target="_blank" rel="noopener">GitHub profile</a></div>
 </div>
 </div></section>
 
@@ -251,7 +319,7 @@ footer a{color:#9fd8d7;font-weight:600}
 <div class="timeline">
 <div class="role"><h3>Data Analyst — Invisor Global</h3><p class="meta">Kochi, India · Mar – Sep 2021</p><p>Analysed and cleaned business data, prepared reports, and supported day-to-day data requests.</p></div>
 <div class="role"><h3>AI and Data Analytics Program — NPower Canada</h3><p class="meta">Oct 2026 – Jan 2027 (expected)</p><p>Hands-on training in Looker, DOMO and Google Analytics.</p></div>
-<div class="role"><h3>Graduate Certificate, Cloud Data Management — Conestoga College</h3><p class="meta">Milton, Ontario · 2024 – 2025</p><p>Cloud data platforms, ETL, data modelling and analytics.</p></div>
+<div class="role"><h3>Graduate Certificate, Cloud Data Management — Conestoga College</h3><p class="meta">Milton, Ontario · May 2024 – Aug 2025</p><p>Cloud data platforms, ETL, data modelling and analytics.</p></div>
 <div class="role"><h3>BTech, Computer Science — PRIST University</h3><p class="meta">Tamil Nadu, India · 2019 – 2023</p><p>Computer science degree; final project was Mediconnect.</p></div>
 </div>
 <div class="card certs"><h3>Certifications</h3><ul>
@@ -266,7 +334,7 @@ footer a{color:#9fd8d7;font-weight:600}
 
 <section id="about"><div class="wrap">
 <h2 class="sec">About</h2>
-<div class="card about"><p>Junior data analyst with a BTech in Computer Science and a graduate certificate in Cloud Data Management from Conestoga College. I'm currently building my skills in NPower Canada's AI and Data Analytics program, with a focus on turning messy data into clean, useful reporting. I'm seeking a junior data analyst, business analyst or BI role in Canada — open to remote, hybrid or on-site work, and willing to relocate anywhere in the country.</p><p class="skilled">Skilled in Power BI, SQL, Python and Excel — tools I can confidently discuss in an interview.</p></div>
+<div class="card about"><p>Junior data analyst with a BTech in Computer Science and a graduate certificate in Cloud Data Management from Conestoga College. I'm currently building my skills in NPower Canada's AI and Data Analytics program, with a focus on turning messy data into clean, useful reporting. I'm seeking a junior data analyst, business analyst or BI role in Canada — open to remote, hybrid or on-site work, and willing to relocate anywhere in the country.</p></div>
 </div></section>
 
 <footer id="contact"><div class="wrap">
@@ -302,7 +370,7 @@ footer a{color:#9fd8d7;font-weight:600}
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Dashboard enlarged">
 <button id="close" aria-label="Close">✕</button>
-<img src="assets/dashboard.png" alt="Retail Sales and Operations KPI dashboard enlarged">
+<img id="lb-img" src="assets/powerbi-overview.png" alt="Project screenshot enlarged">
 </div>
 
 <script>
@@ -315,11 +383,13 @@ burger.addEventListener('click',function(){
 menu.addEventListener('click',function(e){
   if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}
 });
-var lb=document.getElementById('lightbox'),shot=document.getElementById('shot');
-function openLb(){lb.classList.add('open');document.body.style.overflow='hidden';}
+var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lb-img');
+function openLb(src,alt){lbImg.src=src;lbImg.alt=alt||'Project screenshot enlarged';lb.classList.add('open');document.body.style.overflow='hidden';}
 function closeLb(){lb.classList.remove('open');document.body.style.overflow='';}
-shot.addEventListener('click',openLb);
-shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb();}});
+document.querySelectorAll('.shot').forEach(function(img){
+  img.addEventListener('click',function(){openLb(img.src,img.alt);});
+  img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(img.src,img.alt);}});
+});
 lb.addEventListener('click',closeLb);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb();menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
 </script>
@@ -412,7 +482,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb();m
     { k: ['contact', 'email', 'reach', 'message', 'hire'],
       a: "You can email Vineeth at vineethviviz@gmail.com, use the contact form at the bottom of this page, or connect on LinkedIn: https://www.linkedin.com/in/vineeth-kt" },
     { k: ['resume', 'cv'],
-      a: "There's a Resume button at the top of this page. If it doesn't open yet, email vineethviviz@gmail.com and he'll send it over." },
+      a: "Use the Download Resume button at the top of this page, or email vineethviviz@gmail.com and he'll send it over." },
     { k: ['github', 'code', 'linkedin'],
       a: "GitHub: https://github.com/Vineethkt20 — the retail dashboard project is pinned there. LinkedIn: https://www.linkedin.com/in/vineeth-kt" },
     { k: ['available', 'availability', 'start', 'looking', 'role', 'open to'],
