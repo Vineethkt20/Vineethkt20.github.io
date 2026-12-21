@@ -15,7 +15,7 @@ a{color:var(--teal);text-decoration:none}
 /* Header: solid, one row, ~60px */
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .bar{height:60px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-weight:700;color:var(--navy);font-size:1.05rem}
+.logo{font-weight:800;color:var(--navy);font-size:1.35rem;letter-spacing:.08em}.logo span{color:var(--teal)}header{box-shadow:0 2px 14px rgba(18,53,91,.08)}
 .burger{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:10px;cursor:pointer}
 .burger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:.2s}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -44,14 +44,14 @@ header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid 
 /* Sections: tighter gaps */
 section{padding:28px 0 4px}
 h2.sec{color:var(--navy);font-size:1.4rem;margin-bottom:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card{background:linear-gradient(180deg,#fff,#fbfdfd);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:14px;padding:16px;box-shadow:0 6px 20px rgba(18,53,91,.10),0 1px 4px rgba(18,53,91,.06)}
 .card h3{color:var(--navy);font-size:1.05rem;margin-bottom:6px}
 .card p{color:var(--muted);font-size:.95rem}
 /* Project */
-.shot{width:100%;display:block;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}
+.shot{width:100%;display:block;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;box-shadow:0 8px 22px rgba(18,53,91,.14)}
 .hint{font-size:.78rem;color:var(--muted);text-align:center;margin:6px 0 12px}
 .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-.metric{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center}
+.metric{background:linear-gradient(180deg,#fff,var(--soft));border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:10px;padding:10px 6px;text-align:center;box-shadow:0 4px 12px rgba(18,53,91,.10)}
 .metric b{display:block;color:var(--navy);font-size:1.1rem}
 .metric span{color:var(--muted);font-size:.78rem}
 .insight{color:var(--muted);font-size:.95rem;margin-bottom:14px}
@@ -59,20 +59,20 @@ h2.sec{color:var(--navy);font-size:1.4rem;margin-bottom:14px}
 .others{display:grid;gap:12px;margin-top:12px}
 @media(min-width:760px){.others{grid-template-columns:repeat(3,1fr)}}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
-.tag{background:var(--soft);color:var(--navy);padding:4px 10px;border-radius:999px;font-size:.82rem;font-weight:600}
+.tag{background:var(--soft);color:var(--navy);padding:4px 10px;border-radius:999px;font-size:.82rem;font-weight:600;border:1px solid #cfe3e2;box-shadow:0 1px 3px rgba(18,53,91,.08)}
 /* Skills: one card, grouped tags */
 .group{margin-bottom:14px}.group:last-child{margin-bottom:0}
 .group h4{color:var(--teal);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
 .group .tags{margin-top:0}
 /* Experience */
 .timeline{display:grid;gap:12px}
-.role{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:14px 16px}
+.role{background:linear-gradient(180deg,#fff,#fbfdfd);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:14px 16px;box-shadow:0 5px 16px rgba(18,53,91,.09)}
 .role h3{color:var(--navy);font-size:1rem}
 .meta{color:var(--teal);font-weight:600;font-size:.88rem;margin:2px 0 6px}
 .role p{color:var(--muted);font-size:.94rem}
 .certs{margin-top:12px}
 .certs ul{padding-left:18px;color:var(--muted);font-size:.94rem}
-.about p{color:var(--muted)}
+.about p{color:var(--muted)}.about .skilled{margin-top:12px;color:var(--navy);font-weight:600;background:var(--soft);border-left:3px solid var(--teal);border-radius:8px;padding:10px 12px}
 footer{margin-top:32px;background:var(--navy);color:#dce7f2;padding:30px 0 26px}
 footer h2{color:#fff;font-size:1.4rem;margin-bottom:8px}
 footer a{color:#9fd8d7;font-weight:600}
@@ -80,16 +80,16 @@ footer a{color:#9fd8d7;font-weight:600}
 
 /* Stats row */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
-.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 8px;text-align:center}
+.stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-top:3px solid #ffd166;border-radius:12px;padding:12px 8px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.18)}
 .stat b{display:block;font-size:1.15rem;color:#fff}
 .stat span{font-size:.74rem;opacity:.9;line-height:1.3;display:block;margin-top:2px}
 /* Case study */
 .case{display:grid;gap:12px;margin:14px 0}
 @media(min-width:760px){.case{grid-template-columns:repeat(3,1fr)}}
-.case div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.case div{background:linear-gradient(180deg,#fff,#f2f7f7);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:12px;padding:12px 14px;box-shadow:0 4px 14px rgba(18,53,91,.08)}
 .case h4{color:var(--teal);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
 .case p{font-size:.92rem}
-/* How I work */
+/* How I think about data */
 .principles{display:grid;gap:12px}
 @media(min-width:760px){.principles{grid-template-columns:repeat(3,1fr)}}
 .principle .num{width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--teal);font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
@@ -105,13 +105,13 @@ footer a{color:#9fd8d7;font-weight:600}
 .lightbox button{position:absolute;top:14px;right:16px;background:#fff;border:0;width:40px;height:40px;border-radius:50%;font-size:1.2rem;cursor:pointer;color:var(--navy)}
 
 /* Contact form */
-.contact-form{background:#fff;border-radius:14px;padding:16px;margin-top:16px;color:var(--ink);text-align:left}
+.contact-form{background:linear-gradient(180deg,#fff,#fbfdfd);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:16px;padding:18px;margin-top:16px;color:var(--ink);text-align:left;box-shadow:0 12px 32px rgba(0,0,0,.25)}
 .contact-form h3{color:var(--navy);margin-bottom:4px}
 .contact-form p{color:var(--muted);font-size:.92rem;margin-bottom:12px}
-.contact-form label{display:block;font-weight:600;font-size:.88rem;color:var(--navy);margin:10px 0 4px}
-.contact-form input,.contact-form textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font:inherit;font-size:.96rem;background:#fff;color:var(--ink)}
+.contact-form label{display:block;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:14px 0 6px}
+.contact-form input,.contact-form textarea{width:100%;border:1px solid #c9d6e2;border-radius:12px;padding:12px 14px;font:inherit;font-size:.96rem;background:#f8fafc;color:var(--ink);box-shadow:inset 0 2px 5px rgba(18,53,91,.06),0 1px 3px rgba(18,53,91,.05)}.contact-form input::placeholder,.contact-form textarea::placeholder{color:#9aabb9}
 .contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
-.contact-form button{margin-top:14px;background:var(--teal);color:#fff;border:0;border-radius:8px;padding:11px 22px;font-weight:700;font-size:.96rem;cursor:pointer}
+.contact-form button{margin-top:18px;width:100%;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:14px 22px;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 8px 20px rgba(18,53,91,.30)}.contact-form button:hover{background:var(--teal)}
 .contact-form button:disabled{opacity:.6;cursor:wait}
 .form-status{margin-top:12px;font-size:.92rem;border-radius:9px;padding:10px 12px;display:none}
 .form-status.ok{display:block;background:#e6f4f1;color:#0b5c4d}
@@ -172,7 +172,7 @@ footer a{color:#9fd8d7;font-weight:600}
 <body>
 <header><div class="wrap">
 <div class="bar">
-<a class="logo" href="#">Vineeth KT</a>
+<a class="logo" href="#" aria-label="Vineeth KT home">VKT<span>.</span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </div>
 <nav class="menu" id="menu">
@@ -238,11 +238,11 @@ footer a{color:#9fd8d7;font-weight:600}
 
 
 <section id="how"><div class="wrap">
-<h2 class="sec">How I work</h2>
+<h2 class="sec">How I think about data</h2>
 <div class="principles">
-<div class="card principle"><div class="num">1</div><h3>Start with the question</h3><p>Before touching the data, I write down what decision the report needs to support — that keeps the dashboard focused.</p></div>
-<div class="card principle"><div class="num">2</div><h3>Clean it, then check it</h3><p>Duplicates, missing values and odd formats get fixed and documented first, so the numbers can be trusted later.</p></div>
-<div class="card principle"><div class="num">3</div><h3>Show the story plainly</h3><p>A few clear KPIs, honest charts and one or two findings a manager can act on — not a wall of numbers.</p></div>
+<div class="card principle"><div class="num">1</div><h3>Questions before dashboards</h3><p>A chart is only useful if it answers something. I start from the decision — what needs to change, and what number would prove it?</p></div>
+<div class="card principle"><div class="num">2</div><h3>Accuracy before speed</h3><p>Fast and wrong helps no one. I check totals, duplicates and definitions first, so every figure can stand up to a follow-up question.</p></div>
+<div class="card principle"><div class="num">3</div><h3>Insight over decoration</h3><p>Clean layout, honest scales, one clear finding. If a manager can't act on it in a meeting, it isn't finished yet.</p></div>
 </div>
 </div></section>
 
@@ -266,7 +266,7 @@ footer a{color:#9fd8d7;font-weight:600}
 
 <section id="about"><div class="wrap">
 <h2 class="sec">About</h2>
-<div class="card about"><p>I came to Canada for a graduate certificate in Cloud Data Management at Conestoga College after my BTech in Computer Science in India. I'm currently in NPower Canada's AI and Data Analytics program, focused on turning messy data into clean, useful reporting. I'm looking for a junior data analyst, business analyst or BI role in Canada — remote, hybrid or on-site, and I can relocate anywhere in Canada.</p></div>
+<div class="card about"><p>Junior data analyst with a BTech in Computer Science and a graduate certificate in Cloud Data Management from Conestoga College. I'm currently building my skills in NPower Canada's AI and Data Analytics program, with a focus on turning messy data into clean, useful reporting. I'm seeking a junior data analyst, business analyst or BI role in Canada — open to remote, hybrid or on-site work, and willing to relocate anywhere in the country.</p><p class="skilled">Skilled in Power BI, SQL, Python and Excel — tools I can confidently discuss in an interview.</p></div>
 </div></section>
 
 <footer id="contact"><div class="wrap">
@@ -286,14 +286,14 @@ footer a{color:#9fd8d7;font-weight:600}
 <form class="contact-form" id="contact-form" novalidate>
 <h3>Send me a message</h3>
 <p>Prefer email? Write to <a href="mailto:vineethviviz@gmail.com">vineethviviz@gmail.com</a> — or use this form and I'll get back to you soon.</p>
-<label for="cf-name">Your name</label>
-<input id="cf-name" name="name" type="text" autocomplete="name" required>
-<label for="cf-email">Your email</label>
-<input id="cf-email" name="email" type="email" autocomplete="email" required>
+<label for="cf-name">Name</label>
+<input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required>
+<label for="cf-email">Email</label>
+<input id="cf-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
 <label for="cf-message">Message</label>
-<textarea id="cf-message" name="message" rows="4" required></textarea>
+<textarea id="cf-message" name="message" rows="4" placeholder="Tell me about the role or your message..." required></textarea>
 <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button type="submit" id="cf-send">Send message</button>
+<button type="submit" id="cf-send">Send Message</button>
 <div class="form-status" id="cf-status" role="status" aria-live="polite"></div>
 </form>
 
@@ -361,7 +361,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb();m
       }
     }).catch(function(){
       show('err','Sorry, the form could not send just now. Please email vineethviviz@gmail.com directly instead.');
-    }).finally(function(){btn.disabled=false;btn.textContent='Send message';});
+    }).finally(function(){btn.disabled=false;btn.textContent='Send Message';});
   });
 })();
 </script>
