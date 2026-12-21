@@ -78,6 +78,27 @@ footer{margin-top:32px;background:var(--navy);color:#dce7f2;padding:30px 0 26px}
 footer h2{color:#fff;font-size:1.4rem;margin-bottom:8px}
 footer a{color:#9fd8d7;font-weight:600}
 .small{opacity:.75;font-size:.88rem;margin-top:14px}
+
+/* Stats row */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 8px;text-align:center}
+.stat b{display:block;font-size:1.15rem;color:#fff}
+.stat span{font-size:.74rem;opacity:.9;line-height:1.3;display:block;margin-top:2px}
+/* Case study */
+.case{display:grid;gap:12px;margin:14px 0}
+@media(min-width:760px){.case{grid-template-columns:repeat(3,1fr)}}
+.case div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.case h4{color:var(--teal);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.case p{font-size:.92rem}
+/* How I work */
+.principles{display:grid;gap:12px}
+@media(min-width:760px){.principles{grid-template-columns:repeat(3,1fr)}}
+.principle .num{width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--teal);font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+/* Timeline */
+.timeline{position:relative;padding-left:22px}
+.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.role{position:relative}
+.role:before{content:"";position:absolute;left:-22px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid #fff;box-shadow:0 0 0 2px var(--line)}
 /* Lightbox */
 .lightbox{position:fixed;inset:0;background:rgba(10,25,40,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
 .lightbox.open{display:flex}
@@ -104,11 +125,16 @@ footer a{color:#9fd8d7;font-weight:600}
 <p class="loc">Mississauga, Ontario · Open to relocate across Canada</p>
 <h1>Vineeth KT</h1>
 <h2>Junior Data Analyst</h2>
-<p>I build clear Power BI, SQL, Python and Excel dashboards that managers can read in a meeting and act on.</p>
+<p>I turn messy business data into clear dashboards and KPI reports — with Power BI, SQL, Python and Excel — so teams can see what's happening and decide what to do next.</p>
 <div class="btns">
 <a class="btn primary" href="resume.pdf">Resume</a>
 <a class="btn ghost" href="#projects">Projects</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/vineeth-kt" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<div class="stats">
+<div class="stat"><b>5,000</b><span>orders analysed in my retail dashboard project</span></div>
+<div class="stat"><b>30,000+</b><span>records a day in my cloud data project</span></div>
+<div class="stat"><b>4</b><span>completed certifications, 2 more in progress</span></div>
 </div>
 </div></div>
 
@@ -118,13 +144,16 @@ footer a{color:#9fd8d7;font-weight:600}
 <h3>Retail Sales &amp; Operations KPI Dashboard</h3>
 <img class="shot" id="shot" src="assets/dashboard.png" alt="Retail Sales and Operations KPI dashboard" tabindex="0">
 <p class="hint">Tap to enlarge</p>
-<p>Retail managers needed weekly sales, category and returns performance in one view. I cleaned a 5,000-order dataset and built the SQL, Excel workbook and dashboard behind it.</p>
+<div class="case">
+<div><h4>The problem</h4><p>Sales, category and returns numbers lived in separate places, so weekly performance was hard to see at a glance.</p></div>
+<div><h4>What I did</h4><p>Cleaned a 5,000-order dataset, wrote the SQL behind each view, built an Excel KPI workbook, and laid the dashboard out the way I'd build it in Power BI.</p></div>
+<div><h4>What I found</h4><p>Online returns (7.7%) ran well above in-store (4.3%), and November–December alone made up 29.7% of the year's sales.</p></div>
+</div>
 <div class="metrics">
 <div class="metric"><b>$875,906</b><span>Total sales</span></div>
 <div class="metric"><b>32.0%</b><span>Margin</span></div>
 <div class="metric"><b>6.1%</b><span>Return rate</span></div>
 </div>
-<p class="insight"><strong>Key insight:</strong> Online returns (7.7%) ran well above in-store (4.3%) — a clear place to look first.</p>
 <a class="btn teal" href="https://github.com/Vineethkt20/retail-sales-kpi-dashboard" target="_blank" rel="noopener">View on GitHub</a>
 </div>
 
@@ -142,6 +171,16 @@ footer a{color:#9fd8d7;font-weight:600}
 <div class="group"><h4>Data &amp; analysis</h4><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Advanced Excel</span><span class="tag">Data quality</span></div></div>
 <div class="group"><h4>Pipelines &amp; cloud</h4><div class="tags"><span class="tag">ETL</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">MySQL</span><span class="tag">MongoDB</span></div></div>
 <div class="group"><h4>Microsoft 365</h4><div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Apps</span><span class="tag">Power Automate</span><span class="tag">Git</span></div></div>
+</div>
+</div></section>
+
+
+<section id="how"><div class="wrap">
+<h2 class="sec">How I work</h2>
+<div class="principles">
+<div class="card principle"><div class="num">1</div><h3>Start with the question</h3><p>Before touching the data, I write down what decision the report needs to support — that keeps the dashboard focused.</p></div>
+<div class="card principle"><div class="num">2</div><h3>Clean it, then check it</h3><p>Duplicates, missing values and odd formats get fixed and documented first, so the numbers can be trusted later.</p></div>
+<div class="card principle"><div class="num">3</div><h3>Show the story plainly</h3><p>A few clear KPIs, honest charts and one or two findings a manager can act on — not a wall of numbers.</p></div>
 </div>
 </div></section>
 
